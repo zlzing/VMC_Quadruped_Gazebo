@@ -1,0 +1,37 @@
+/build/
+/install/
+/log/
+
+# Local configurations
+/.vscode/
+/.codex/
+/.agents/
+/.aws/
+/.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+
+# Temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Local secrets
+.env
+.env.*
+*.pem
+*.key
+
+# ROS bags
+*.bag
+*.db3
+*.mcap

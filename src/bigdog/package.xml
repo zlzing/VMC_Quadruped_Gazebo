@@ -1,0 +1,19 @@
+<package format="3">
+  <name>bigdog</name>
+  <version>0.1.0</version>
+  <description>Bigdog servo simulation for Gazebo Classic</description>
+  <maintainer email="maintainer@example.com">Bigdog maintainer</maintainer>
+  <license>TODO</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>gazebo_dev</depend>
+  <depend>qtbase5-dev</depend>
+  <depend>rclcpp</depend>
+  <depend>std_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>rosgraph_msgs</depend>
+  <exec_depend>gazebo</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>ros2launch</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>
